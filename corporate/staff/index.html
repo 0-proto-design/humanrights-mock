@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>スタッフ紹介 | ヒューマンライツ株式会社（デザイン確認用）</title>
+<meta name="description" content="ヒューマンライツ株式会社の各拠点のスタッフをご紹介します。（デザイン確認用見本）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<p class="mock-note">デザイン確認用の見本（下層ページ：スタッフ紹介）です。氏名・得意分野は仮です。写真はAIで作ったイメージです。拠点の絞り込みは見本用の動きです。</p>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../index.html">
+      <img src="../img/logo-mark.svg" alt="" width="40" height="40">
+      <span>ヒューマンライツ株式会社</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+      <span class="menu-button-line" aria-hidden="true"></span>
+      <span class="menu-button-text">メニュー</span>
+    </button>
+    <nav id="global-nav" class="global-nav" aria-label="メインメニュー">
+      <ul>
+        <li class="has-sub"><a href="../about/index.html">私たちについて</a>
+          <ul class="sub-menu">
+            <li><a href="../about/index.html">私たちについて</a></li>
+            <li><a href="../company/index.html">会社概要</a></li>
+            <li><a href="../company/index.html#offices">拠点一覧</a></li>
+          </ul>
+        </li>
+        <li class="has-sub"><a href="#">事業内容</a>
+          <ul class="sub-menu">
+            <li><a href="#">個人のお客様</a></li>
+            <li><a href="#">法人のお客様</a></li>
+            <li><a href="#">損害保険</a></li>
+            <li><a href="#">取扱保険会社一覧</a></li>
+          </ul>
+        </li>
+        <li><a href="../staff/index.html">スタッフ紹介</a></li>
+        <li><a href="#">お知らせ</a></li>
+        <li><a href="#" target="_blank" rel="noopener">採用情報<span class="ext" aria-label="（別タブで開く）">↗</span></a></li>
+        <li class="nav-contact"><a href="../index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ページタイトル（SWELL：タイトル位置「コンテンツ上」） -->
+<div class="l-topTitleArea">
+  <div class="l-topTitleArea__body container">
+    <h1 class="c-pageTitle"><span class="c-pageTitle__inner">スタッフ紹介</span></h1>
+  </div>
+</div>
+
+<!-- パンくず（SWELL：位置「タイトルの下」） -->
+<div id="breadcrumb" class="p-breadcrumb">
+  <ol class="p-breadcrumb__list container">
+    <li class="p-breadcrumb__item"><a class="p-breadcrumb__text" href="../index.html">ホーム</a></li>
+    <li class="p-breadcrumb__item"><span class="p-breadcrumb__text" aria-current="page">スタッフ紹介</span></li>
+  </ol>
+</div>
+
+<main class="l-mainContent post_content">
+
+  <section class="p-staff-list" aria-labelledby="staff-title">
+    <div class="container" data-fade>
+      <p class="label"><span class="label-en">Staff</span></p>
+      <h2 id="staff-title">ご相談をお受けするスタッフ</h2>
+      <p class="p-staff-list__lead">担当者のご指名も承ります。お問い合わせの際に、スタッフの名前をお伝えください。</p>
+      <div class="p-staff-list__filter" role="group" aria-label="拠点で絞り込む">
+        <button type="button" class="is-active" data-filter="all">すべて</button>
+        <button type="button" data-filter="fukuoka">本社・福岡</button>
+        <button type="button" data-filter="okinawa">沖縄</button>
+        <button type="button" data-filter="tokyo">東京</button>
+        <button type="button" data-filter="osaka">大阪</button>
+      </div>
+      <ul class="p-staff-list__cards">
+        <li data-office="tokyo">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-01.webp" alt="東京支社のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">東京支社</p>
+            <p class="name">佐藤 健一<span>（仮）</span></p>
+            <ul class="tags"><li>法人保険</li><li>損害保険</li></ul>
+          </a>
+        </li>
+        <li data-office="fukuoka">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-02.webp" alt="本社・福岡支社のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">本社・福岡支社</p>
+            <p class="name">田中 美和<span>（仮）</span></p>
+            <ul class="tags"><li>個人保険</li><li>相続</li></ul>
+          </a>
+        </li>
+        <li data-office="okinawa">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-03.webp" alt="沖縄支社のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">沖縄支社</p>
+            <p class="name">高橋 誠<span>（仮）</span></p>
+            <ul class="tags"><li>個人保険</li><li>医療・がん保険</li></ul>
+          </a>
+        </li>
+        <li data-office="osaka">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-04.webp" alt="大阪営業所のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">大阪営業所</p>
+            <p class="name">中村 彩<span>（仮）</span></p>
+            <ul class="tags"><li>法人保険</li><li>事故対応</li></ul>
+          </a>
+        </li>
+        <li data-office="fukuoka">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-05.webp" alt="本社・福岡支社のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">本社・福岡支社</p>
+            <p class="name">小林 直樹<span>（仮）</span></p>
+            <ul class="tags"><li>損害保険</li><li>事故対応</li></ul>
+          </a>
+        </li>
+        <li data-office="tokyo">
+          <a href="sample/index.html">
+            <div class="photo"><img src="../img/staff-06.webp" alt="東京支社のスタッフ（イメージ）" width="600" height="800" loading="lazy" decoding="async"></div>
+            <p class="office">東京支社</p>
+            <p class="name">伊藤 さくら<span>（仮）</span></p>
+            <ul class="tags"><li>個人保険</li><li>資産形成</li></ul>
+          </a>
+        </li>
+      </ul>
+      <p class="note is-mock-note">※写真はAIで作ったイメージです。写真の掲載が難しい方は、似顔絵やシルエットで掲載します。<br>※「ご指名」は仮の文章です。指名でのご相談に対応しているか、お客様に確認が必要です。</p>
+    </div>
+  </section>
+
+</main>
+
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-head" data-fade>
+        <p class="label label-light"><span class="label-en">Contact</span>お問い合わせ</p>
+        <h2 id="contact-title" class="section-title">お問い合わせ</h2>
+      </div>
+      <ul class="contact-list" data-fade>
+        <li><a href="#"><span class="contact-name">一般のお問い合わせ</span><span class="contact-text">保険のご相談、資料のご請求など</span></a></li>
+        <li><a href="#"><span class="contact-name">苦情・ご相談の受付</span><span class="contact-text">当社の対応へのご意見・ご相談</span></a></li>
+        <li><a href="#"><span class="contact-name">採用に関するご相談</span><span class="contact-text">応募前のご質問、面談のご希望など</span></a></li>
+      </ul>
+      <p class="contact-tel">お電話でのお問い合わせは、最寄りの拠点までお願いいたします。<br>営業時間 9:00～18:00（土日祝日、年末年始を除く）</p>
+    </div>
+  </section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="footer-logo" href="../index.html">
+        <img src="../img/logo-mark.svg" alt="" width="52" height="52">
+        <span>ヒューマンライツ株式会社</span>
+      </a>
+      <ul class="footer-nav">
+        <li><a href="../about/index.html">私たちについて</a></li>
+        <li><a href="../company/index.html">会社概要</a></li>
+        <li><a href="#">事業内容</a></li>
+        <li><a href="../staff/index.html">スタッフ紹介</a></li>
+        <li><a href="#">採用情報</a></li>
+        <li><a href="#">お知らせ</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <ul class="office-list">
+      <li><p class="office-name">本社・福岡支社</p><p>〒810-0041<br>福岡県福岡市中央区大名2-4-22 <span class="nowrap">新日本ビル 4F</span><br>本社 <span class="nowrap">TEL: <a class="tel" href="tel:092-717-4870">092-717-4870</a>（代）</span> <span class="nowrap">FAX: 092-717-4888</span><br>福岡支社 <span class="nowrap">TEL: <a class="tel" href="tel:092-717-4915">092-717-4915</a></span> <span class="nowrap">FAX: 092-717-4877</span></p></li>
+      <li><p class="office-name">沖縄支社</p><p>〒900-0015<br>沖縄県那覇市久茂地1-7-1 <span class="nowrap">琉球リース総合ビル 2F</span><br><span class="nowrap">TEL: <a class="tel" href="tel:098-866-8214">098-866-8214</a></span> <span class="nowrap">FAX: 098-866-8217</span></p></li>
+      <li><p class="office-name">東京支社</p><p>〒105-0011<br>東京都港区芝公園1-8-21 <span class="nowrap">芝公園リッジビル 7F</span><br><span class="nowrap">TEL: <a class="tel" href="tel:03-6441-3677">03-6441-3677</a></span> <span class="nowrap">FAX: 03-6441-3678</span></p></li>
+      <li><p class="office-name">大阪営業所</p><p>〒532-0011<br>大阪府大阪市淀川区西中島1-9-20 <span class="nowrap">新中島ビル 6F</span><br><span class="nowrap">TEL: <a class="tel" href="tel:06-4862-5087">06-4862-5087</a></span> <span class="nowrap">FAX: 06-4862-5097</span></p></li>
+    </ul>
+    <div class="footer-bottom">
+      <ul class="policy-nav">
+        <li><a href="#">お客さま本位の業務運営方針</a></li>
+        <li><a href="#">個人情報保護方針</a></li>
+        <li><a href="#">勧誘方針</a></li>
+        <li><a href="#">取扱保険会社</a></li>
+        <li><a href="#">サイトマップ</a></li>
+      </ul>
+      <a class="pmark" target="_blank" rel="noopener noreferrer" href="https://privacymark.jp/"><img src="../img/privacymark.jpg" alt="ヒューマンライツ株式会社はプライバシーマークを取得しております。" width="148" height="59"></a>
+    </div>
+    <p class="copyright">Copyright (C) HUMAN RIGHTS CO., LTD.</p>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
