@@ -983,3 +983,4 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-company-offices .contacts dt { font-weight: 700; color: var(--navy); }
 .p-company-offices .contacts dd { margin: 0; }
 .p-company-offices .is-mock-note { margin-top: 12px; font-size: 12px; line-height: 1.7; }
+.is-mock-note a { color: inherit; text-decoration: underline; }
