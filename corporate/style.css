@@ -1165,3 +1165,9 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .post_content .text-link .button + .button { margin-left: 12px; }
 @media (max-width: 599px) { .post_content .text-link .button + .button { margin: 12px 0 0; } }
 .p-office-news .text-link { margin-top: 32px; }
+.p-biz-case__body { display: grid; grid-template-columns: 1fr 280px; gap: 40px; align-items: start; }
+.p-biz-case__photo { margin: 0; }
+.p-biz-case__photo img { width: 100%; height: auto; }
+.p-biz-case__photo figcaption { margin-top: 8px; font-size: 13px; color: var(--sub); text-align: center; }
+.p-biz-case__item > .is-mock-note { margin-top: 16px; font-size: 12px; }
+@media (max-width: 899px) { .p-biz-case__body { grid-template-columns: 1fr; gap: 24px; } .p-biz-case__photo { max-width: 280px; } }
