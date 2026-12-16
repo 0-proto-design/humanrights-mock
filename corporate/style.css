@@ -1158,3 +1158,4 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
   .p-biz-voices__list, .p-insurers__list { grid-template-columns: 1fr; }
   .p-contact-menu__list a { padding: 28px 24px; }
 }
+.post_content .p-mock-top { margin: 0 0 32px; padding: 12px 16px; border: 1px solid #d32f2f; font-size: 14px; }
