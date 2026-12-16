@@ -1164,3 +1164,4 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-biz-authority .u-mt { margin-top: 40px; }
 .post_content .text-link .button + .button { margin-left: 12px; }
 @media (max-width: 599px) { .post_content .text-link .button + .button { margin: 12px 0 0; } }
+.p-office-news .text-link { margin-top: 32px; }
