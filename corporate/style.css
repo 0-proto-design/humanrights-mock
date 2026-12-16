@@ -1000,3 +1000,29 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
   .p-staff-compare .type { padding: 2px 6px; font-size: 10px; }
   .p-staff-compare .name { font-size: 13px; }
 }
+
+/* 拠点詳細（例：本社・福岡支社） */
+.p-office-info__inner { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: start; }
+.p-office-info__photo { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; }
+.p-office-info__photo img { width: 100%; height: 100%; object-fit: cover; }
+.p-office-info table th { width: 120px; }
+.p-office-access__inner { display: grid; grid-template-columns: 4fr 7fr; gap: 56px; align-items: start; }
+.p-office-access .addr { margin: 0; font-weight: 500; }
+.p-office-access .access { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--sub); }
+.p-office-access .access li { position: relative; padding-left: 14px; }
+.p-office-access .access li::before { content: ""; position: absolute; left: 0; top: .75em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.p-office-access .text-link { margin-top: 28px; }
+.p-office-access__map { aspect-ratio: 16 / 10; background: var(--white); }
+.p-office-access__map iframe { display: block; width: 100%; height: 100%; border: 0; }
+.p-office-staff .p-staff-list__cards { margin-top: 8px; }
+.p-office-staff .text-link { margin-top: 48px; text-align: center; }
+.p-office-other h2 { margin-top: 0; }
+.p-office-other ul { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+@media (max-width: 899px) {
+  .p-office-info__inner, .p-office-access__inner { grid-template-columns: 1fr; gap: 28px; }
+  .p-office-access__map { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 599px) {
+  .p-office-other ul { flex-direction: column; }
+  .p-office-other .button { width: 100%; }
+}
