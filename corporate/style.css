@@ -1077,11 +1077,13 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .post_content .tel { color: var(--navy); font-weight: 700; text-decoration: none; }
 
 /* 取扱保険会社一覧 */
-.p-insurers__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; border-top: 1px solid var(--navy); }
-.p-insurers__list li { border-bottom: 1px solid var(--line); }
-.p-insurers__list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 4px; font-size: 15px; text-decoration: none; transition: color .3s; }
-.p-insurers__list a::after { content: ""; flex-shrink: 0; width: 12px; height: 12px; background: var(--sub); -webkit-mask: var(--icon-external) center / contain no-repeat; mask: var(--icon-external) center / contain no-repeat; }
-.p-insurers__list a:hover { color: var(--navy); }
+/* ロゴカード（12-17 K）。ロゴが届くまでは .logo に社名を仮置き。本番は .logo の中を <img alt="正式社名"> に差し替え */
+.p-insurers__list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.p-insurers__list a { position: relative; display: block; height: 100%; padding: 14px 14px 26px; background: var(--white); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; transition: border-color .3s, transform .3s var(--ease), box-shadow .3s; }
+.p-insurers__list .logo { display: flex; align-items: center; justify-content: center; min-height: 72px; padding: 8px; background: #eceef0; border-radius: 4px; font-size: 12px; line-height: 1.5; color: var(--sub); text-align: center; }
+.p-insurers__list a::after { content: ""; position: absolute; right: 10px; bottom: 8px; width: 11px; height: 11px; background: var(--sub); opacity: .6; -webkit-mask: var(--icon-external) center / contain no-repeat; mask: var(--icon-external) center / contain no-repeat; transition: background .3s, opacity .3s; }
+.p-insurers__list a:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,46,68,.08); }
+.p-insurers__list a:hover::after { background: var(--gold); opacity: 1; }
 
 /* お知らせ一覧・詳細（SWELL の投稿リスト・投稿ページ） */
 .p-news-archive__filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
@@ -1151,12 +1153,13 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
   .p-biz-intro__photo { order: -1; }
   .p-biz-case__item { padding: 28px 20px; }
   .p-biz-keywords__group { padding: 24px 20px; }
-  .p-insurers__list { grid-template-columns: repeat(2, 1fr); }
+  .p-insurers__list { grid-template-columns: repeat(3, 1fr); }
   .p-form__row { grid-template-columns: 1fr; gap: 8px; }
   .p-sitemap__list { gap: 0; }
 }
 @media (max-width: 599px) {
-  .p-biz-voices__list, .p-insurers__list { grid-template-columns: 1fr; }
+  .p-biz-voices__list { grid-template-columns: 1fr; }
+  .p-insurers__list { grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .p-contact-menu__list a { padding: 28px 24px; }
 }
 .post_content .p-mock-top { margin: 0 0 32px; padding: 12px 16px; border: 1px solid #d32f2f; font-size: 14px; }
