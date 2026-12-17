@@ -1181,3 +1181,8 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-doc-files .meta { display: inline-flex; align-items: center; gap: 8px; }
 .p-doc-files .meta::before { content: ""; width: 18px; height: 18px; background: var(--navy); -webkit-mask: var(--icon-pdf) center / contain no-repeat; mask: var(--icon-pdf) center / contain no-repeat; }
 .p-doc-files a:hover .name { color: var(--navy); text-decoration: underline; }
+/* 個人情報保護方針：利用目的の一覧（SWELL の説明リストで再現） */
+.p-purpose { margin: 16px 0 24px; border-top: 1px solid var(--line); }
+.p-purpose > div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.p-purpose dt { font-weight: 700; color: var(--navy); }
+.p-purpose dd { margin: 6px 0 0; font-size: 14px; color: var(--sub); line-height: 1.8; }
