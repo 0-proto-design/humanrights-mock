@@ -1171,3 +1171,8 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-biz-case__photo figcaption { margin-top: 8px; font-size: 13px; color: var(--sub); text-align: center; }
 .p-biz-case__item > .is-mock-note { margin-top: 16px; font-size: 12px; }
 @media (max-width: 899px) { .p-biz-case__body { grid-template-columns: 1fr; gap: 24px; } .p-biz-case__photo { max-width: 280px; } }
+/* お問い合わせ窓口のカード：押せることがわかるよう右側に矢印 */
+.p-contact-menu__list a { position: relative; padding-right: 88px; }
+.p-contact-menu__list a::after { content: "→"; position: absolute; right: 36px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--gold); transition: transform .3s var(--ease); }
+.p-contact-menu__list a:hover::after { transform: translate(6px, -50%); }
+@media (max-width: 599px) { .p-contact-menu__list a { padding-right: 64px; } .p-contact-menu__list a::after { right: 24px; } }
