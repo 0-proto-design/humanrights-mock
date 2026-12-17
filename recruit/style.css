@@ -662,3 +662,5 @@ h1, h2, h3, p { margin: 0; }
   .global-nav .nav-entry a { display: block; text-align: center; font-size: 16px; }
   .site-logo .logo-sub { padding: 1px 6px; font-size: 9px; }
 }
+/* 番号：白抜き（線）だと字形の重なりに線が出るため、塗りにする（K、12-17） */
+.strength-num, .work-num { color: var(--gold); -webkit-text-stroke: 0; }
