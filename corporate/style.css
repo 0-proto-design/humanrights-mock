@@ -858,7 +858,7 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-about-message__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 .p-about-greeting__inner { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; align-items: start; }
 .p-about-greeting__photo { margin: 0; }
-.p-about-greeting__photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.p-about-greeting__photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; padding: 12px; background: var(--white); } /* 白い額：グレーの背景とイラストの淡い緑白を分ける（K、12-18） */
 .p-about-greeting__photo figcaption { margin-top: 8px; font-size: 12px; color: var(--sub); }
 .p-about-greeting__body { max-width: 760px; }
 .p-about-strength__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 0; padding: 0; list-style: none; }
