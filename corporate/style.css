@@ -1201,7 +1201,7 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .staff-card.is-text a:hover,
 .p-staff-list__cards.is-text a:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(26,46,68,.08); }
 .staff-card.is-text .staff-office { margin-top: 0; }
-.staff-card.is-text .staff-name { font-size: 20px; }
+.staff-card.is-text .staff-name { font-size: 24px; font-weight: 700; } /* 名前を大きく（12-22 K） */
 .staff-card.is-text .staff-quote,
 .p-staff-list__cards.is-text .quote { position: relative; margin-top: 20px; padding-top: 28px; font-size: 16px; font-weight: 500; line-height: 1.9; color: var(--navy); }
 .staff-card.is-text .staff-quote::before,
@@ -1211,7 +1211,7 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .staff-card.is-text .staff-more::after,
 .p-staff-list__cards.is-text .more::after { content: " →"; color: var(--gold); }
 .p-staff-list__cards.is-text { grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.p-staff-list__cards.is-text .name { font-size: 19px; }
+.p-staff-list__cards.is-text .name { font-size: 24px; } /* 名前を大きく（12-22 K） */
 /* 詳細：写真の列をなくし、左に名前、右にひと言 */
 .p-staff-profile__inner.is-text { grid-template-columns: 1fr; }
 .p-staff-profile__inner.is-text .body { display: grid; grid-template-columns: 4fr 7fr; gap: 0 64px; align-items: center; }

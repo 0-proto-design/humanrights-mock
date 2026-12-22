@@ -671,6 +671,7 @@ h1, h2, h3, p { margin: 0; }
 .staff-card.is-text .staff-a { margin-top: 18px; font-weight: 900; font-size: 22px; line-height: 1.7; color: var(--navy); }
 .staff-card.is-text .staff-who { margin-top: auto; padding-top: 24px; border-top: 1px solid var(--line); }
 .staff-card.is-text .staff-office { margin-top: 0; }
+.staff-card.is-text .staff-name { font-size: 22px; } /* 名前を少し大きく（12-22 K） */
 @media (max-width: 899px) {
   .staff-card.is-text { min-height: 320px; padding: 28px 24px 22px; }
   .staff-card.is-text .staff-a { font-size: 19px; }
