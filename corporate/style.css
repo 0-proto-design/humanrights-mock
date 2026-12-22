@@ -1191,3 +1191,38 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-purpose > div { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .p-purpose dt { font-weight: 700; color: var(--navy); }
 .p-purpose dd { margin: 6px 0 0; font-size: 14px; color: var(--sub); line-height: 1.8; }
+
+/* テキストのみ案（12-22 制作会社：似顔絵も出せない場合の案）。画像の代わりに「ひと言」で人柄を見せる。
+   本番では、リスト（ul）に is-text を付けるだけで切り替えられる想定 */
+.staff-list.is-text { align-items: flex-start; }
+.staff-card.is-text a,
+.p-staff-list__cards.is-text a { position: relative; display: flex; flex-direction: column; height: 100%; padding: 28px 24px 24px; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--gold); text-decoration: none; transition: border-color .3s, transform .3s var(--ease), box-shadow .3s; }
+.staff-card.is-text a { min-height: 360px; }
+.staff-card.is-text a:hover,
+.p-staff-list__cards.is-text a:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(26,46,68,.08); }
+.staff-card.is-text .staff-office { margin-top: 0; }
+.staff-card.is-text .staff-name { font-size: 20px; }
+.staff-card.is-text .staff-quote,
+.p-staff-list__cards.is-text .quote { position: relative; margin-top: 20px; padding-top: 28px; font-size: 16px; font-weight: 500; line-height: 1.9; color: var(--navy); }
+.staff-card.is-text .staff-quote::before,
+.p-staff-list__cards.is-text .quote::before { content: "\201C"; position: absolute; top: -6px; left: -2px; font: 500 48px/1 var(--en); color: var(--gold); }
+.staff-card.is-text .staff-more,
+.p-staff-list__cards.is-text .more { margin-top: auto; padding-top: 20px; font-size: 13px; color: var(--sub); }
+.staff-card.is-text .staff-more::after,
+.p-staff-list__cards.is-text .more::after { content: " →"; color: var(--gold); }
+.p-staff-list__cards.is-text { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.p-staff-list__cards.is-text .name { font-size: 19px; }
+/* 詳細：写真の列をなくし、左に名前、右にひと言 */
+.p-staff-profile__inner.is-text { grid-template-columns: 1fr; }
+.p-staff-profile__inner.is-text .body { display: grid; grid-template-columns: 4fr 7fr; gap: 0 64px; align-items: center; }
+.p-staff-profile__inner.is-text .body > :not(.lead) { grid-column: 1; }
+.p-staff-profile__inner.is-text .lead { grid-column: 2; grid-row: 1 / span 4; position: relative; margin: 0; padding: 40px 0 40px 48px; border-left: 1px solid var(--line); font-size: clamp(20px, 2.2vw, 26px); line-height: 1.8; }
+.p-staff-profile__inner.is-text .lead::before { content: "\201C"; position: absolute; top: 0; left: 40px; font: 500 64px/1 var(--en); color: var(--gold); }
+.p-staff-profile__inner.is-text .tags { margin-top: 16px; }
+@media (max-width: 899px) {
+  .staff-card.is-text a { min-height: 280px; }
+  .p-staff-list__cards.is-text { grid-template-columns: 1fr; gap: 16px; }
+  .p-staff-profile__inner.is-text .body { grid-template-columns: 1fr; }
+  .p-staff-profile__inner.is-text .lead { grid-column: 1; grid-row: auto; margin-top: 28px; padding: 32px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .p-staff-profile__inner.is-text .lead::before { top: 20px; left: 0; }
+}
