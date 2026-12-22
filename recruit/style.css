@@ -664,3 +664,14 @@ h1, h2, h3, p { margin: 0; }
 }
 /* 番号：白抜き（線）だと字形の重なりに線が出るため、塗りにする（K、12-17） */
 .strength-num, .work-num { color: var(--gold); -webkit-text-stroke: 0; }
+
+/* テキストのみ案（12-22 制作会社：社員の画像を出せない場合の案）。回答の言葉を主役に */
+.staff-card.is-text { display: flex; flex-direction: column; min-height: 380px; padding: 36px 32px 28px; background: var(--white); border-top: 4px solid var(--gold); box-shadow: 0 10px 30px rgba(26,46,68,.06); }
+.staff-card.is-text .staff-q { margin-top: 0; padding-top: 0; border-top: 0; font-size: 14px; }
+.staff-card.is-text .staff-a { margin-top: 18px; font-weight: 900; font-size: 22px; line-height: 1.7; color: var(--navy); }
+.staff-card.is-text .staff-who { margin-top: auto; padding-top: 24px; border-top: 1px solid var(--line); }
+.staff-card.is-text .staff-office { margin-top: 0; }
+@media (max-width: 899px) {
+  .staff-card.is-text { min-height: 320px; padding: 28px 24px 22px; }
+  .staff-card.is-text .staff-a { font-size: 19px; }
+}
