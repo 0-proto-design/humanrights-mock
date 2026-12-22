@@ -135,6 +135,18 @@
   photos.forEach(function (el) { el.classList.add('is-ready'); pio.observe(el); });
 
   // スタッフ：ドラッグで横に送る（PC）
+  // 数字のカウントアップ（12-22 制作会社）：0 から data-count の数まで
+  document.querySelectorAll('.numbers-value[data-count]').forEach(function (el) {
+    var node = el.firstChild, end = +el.dataset.count, obj = { v: 0 };
+    if (!node || node.nodeType !== 3) return;
+    node.nodeValue = '0';
+    gsap.to(obj, {
+      v: end, duration: 1.6, ease: 'power2.out',
+      scrollTrigger: { trigger: el, start: 'top 85%', once: true },
+      onUpdate: function () { node.nodeValue = Math.round(obj.v); }
+    });
+  });
+
   var list = document.querySelector('.staff-list');
   if (list) {
     var down = false, startX = 0, startLeft = 0;
