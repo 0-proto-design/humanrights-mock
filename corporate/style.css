@@ -1231,3 +1231,5 @@ a.p-breadcrumb__text:hover { color: var(--navy); text-decoration: underline; }
 .p-ceo-compare figure { width: 220px; margin: 0; }
 .p-ceo-compare img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; padding: 8px; background: var(--white); }
 .p-ceo-compare figcaption { margin-top: 8px; font-size: 13px; color: #d32f2f; font-weight: 500; }
+/* 似顔絵の枠に細い線（12-24）：いただく似顔絵も似顔絵なしの絵も背景が白なので、白い背景のページでも枠の境目が分かるように */
+.p-staff-list__cards .photo, .staff-photo, .p-staff-profile .photo { background: var(--white); border: 1px solid var(--line); }
